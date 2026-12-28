@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta QB Geek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a monthly video-production quote for a geek collectibles store in Recife
+   IDEA   Luan's proposal sheet, same black-and-blue identity
+   PICTURE a phone playing a reel, with reel frames stacked behind it
+   COLOUR ground #0e0e0f, ink #f4efe8, blue gradient #0b3196→#2b7bf0, accent #8cc8ff
+   TYPE   Archivo expanded 800 for display, Archivo 400 for text
+   LAYOUT laptop: title left, picture right; then inclusions, three packages, steps, conditions; phone: stacked */
+:root{color-scheme:dark;--bg:#0e0e0f;--bg2:#161617;--line:#262b36;--ink:#f4efe8;--mute:#b4b8c2;--g1:#0b3196;--g2:#2b7bf0;--acc:#8cc8ff;--blue:linear-gradient(135deg,var(--g1),var(--g2))}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,16px)}
+h1,h2,h3{font-stretch:125%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,54px)}
+h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:22px}
+h3{font-size:18px;line-height:1.25}
+p{margin:0 0 1em}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:18px}
+.logo{font-stretch:125%;font-weight:800;font-size:19px}
+.logo span{color:#4d9bff}
+.ref{font-size:14px;color:var(--mute)}
+.top{padding-block:clamp(36px,6vw,80px)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:center}
+.for{font-size:15px;color:var(--acc);font-weight:600;margin-bottom:14px}
+.top .lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:54ch;margin-top:18px}
+.plans{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px;margin-top:30px}
+.plan{border-radius:18px;padding:22px 24px;border:1px solid var(--line);background:var(--bg2)}
+.plan.main{background:var(--blue);border:0}
+.plan small{display:block;font-size:14px;color:var(--mute)}
+.plan.main small{color:#d6e6ff}
+.plan b{display:block;font-stretch:125%;font-weight:800;font-size:clamp(34px,4.4vw,50px);line-height:1;white-space:nowrap;margin:8px 0 10px}
+.plan b em{font-style:normal;font-size:.4em;font-stretch:100%;font-weight:600;letter-spacing:0;margin-left:4px}
+.plan span{display:block;font-size:14.5px;line-height:1.45;color:var(--mute)}
+.plan.main span{color:#e8f1ff}
+.pic{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin-inline:auto}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+section{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin-bottom:10px}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.card li{margin-bottom:6px}
+.card .big{font-stretch:125%;font-weight:800;font-size:30px;line-height:1;color:var(--acc);margin-bottom:10px;white-space:nowrap}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:700;background:var(--bg2)}
+th:not(:first-child),td:not(:first-child){text-align:center;width:22%}
+tr:last-child td{border-bottom:0}
+.y{color:var(--acc);font-weight:700}
+.n{color:#6b7280}
+tfoot td{font-weight:800;font-stretch:115%;background:var(--bg2);white-space:nowrap}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.steps li{position:relative;padding-top:40px}
+.steps li::before{content:"";position:absolute;top:4px;left:0;width:18px;height:18px;border-radius:50%;border:3px solid #4d9bff;background:var(--bg)}
+.steps li::after{content:"";position:absolute;top:12px;left:26px;right:-10px;height:2px;background:#24407a}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font-stretch:115%;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:15px}
+.cond{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.cond div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cond div span:first-child{color:var(--mute)}
+.cond div span:last-child{text-align:right;font-weight:600}
+.cta{background:var(--blue);border:0}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;align-items:center}
+.cta h2{margin:0 0 10px}
+.cta p{margin:0;color:#e8f1ff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:#fff;color:#0b3196;font-weight:700;text-decoration:none}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.cta .side{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.cta .side small{color:#d6e6ff;font-size:14px}
+footer{padding:24px 0;color:var(--mute);font-size:14px}
+@media(max-width:960px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:860px){.top .wrap,.cta .wrap{grid-template-columns:minmax(0,1fr)}.pic{max-width:340px}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:28px}.steps li:nth-child(2)::after{display:none}.cond{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.plans,.cols{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.steps li::after{display:none}th,td{padding:12px 10px;font-size:14px}}
+
+.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:14px}
+.inc div{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px}
+.inc b{display:block;font-size:17px;margin-bottom:6px;font-stretch:110%}
+.inc span{display:block;font-size:15px;color:var(--mute);line-height:1.45}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;max-width:1040px}
+.pk .plan{border-radius:18px;padding:24px;border:1px solid var(--line);background:var(--bg2);overflow:hidden;display:flex;flex-direction:column}
+.pk .plan.main{background:var(--blue);border:0}
+.pk .rib{align-self:flex-start;font-size:12.5px;font-weight:700;background:#fff;color:#0b3196;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.pk small{display:block;font-size:14px;color:var(--mute)}
+.pk .plan.main small{color:#d6e6ff}
+.pk h3{font-size:24px;font-stretch:115%;font-weight:800;margin:4px 0 2px}
+.pk b{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;font-stretch:110%;font-weight:800;font-size:clamp(30px,3.2vw,40px);line-height:1.05;margin:14px 0 4px}
+.pk b em{font-style:normal;font-size:16px;font-stretch:100%;font-weight:600;opacity:.85}
+.pk .pv{font-size:14px;color:var(--acc);margin-bottom:14px}
+.pk .plan.main .pv{color:#fff}
+.pk ul{list-style:none;margin:auto 0 0;padding:0}
+.pk li{font-size:14.5px;color:var(--mute);padding:7px 0 7px 22px;border-top:1px solid var(--line);position:relative}
+.pk .plan.main li{color:#e8f1ff;border-color:rgba(255,255,255,.2)}
+.pk li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:6px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);opacity:.8}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">Luan<span>.</span>Silva</div><div class="ref">Proposta comercial · 28/12/2026</div></div></header>
+
+<div class="top"><div class="wrap">
+  <div>
+    <div class="for">Para QB Geek · @qb.geek</div>
+    <h1>Vídeos para o Instagram da QB Geek</h1>
+    <p class="lead">Reels com constância para mostrar os lançamentos, os colecionáveis e os eventos de sábado do seu refúgio nerd em Recife. Mais gente vendo a loja, mais gente vindo até ela.</p>
+  </div>
+  <div class="pic" role="img" aria-label="Ilustração de um celular reproduzindo um reel, com outros vídeos ao fundo">
+    <svg viewBox="0 0 400 400">
+      <defs><linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3196"/><stop offset="1" stop-color="#2b7bf0"/></linearGradient></defs>
+      <ellipse cx="200" cy="372" rx="160" ry="12" fill="#000" opacity=".5"/>
+      <rect x="40" y="70" width="120" height="210" rx="16" fill="#161a24" stroke="#2e3d5c" transform="rotate(-10 100 175)"/>
+      <rect x="240" y="70" width="120" height="210" rx="16" fill="#161a24" stroke="#2e3d5c" transform="rotate(10 300 175)"/>
+      <rect x="62" y="96" width="76" height="12" rx="6" fill="#2e3d5c" transform="rotate(-10 100 175)"/>
+      <rect x="262" y="96" width="76" height="12" rx="6" fill="#2e3d5c" transform="rotate(10 300 175)"/>
+      <g transform="translate(120 30)">
+        <rect width="160" height="320" rx="26" fill="#1c1f27"/>
+        <rect x="8" y="8" width="144" height="304" rx="20" fill="url(#bl)"/>
+        <rect x="60" y="14" width="40" height="8" rx="4" fill="#1c1f27"/>
+        <circle cx="80" cy="150" r="30" fill="#fff" opacity=".95"/>
+        <path d="M71 135 l26 15 -26 15z" fill="#2b7bf0"/>
+        <rect x="22" y="250" width="90" height="8" rx="4" fill="#fff" opacity=".9"/>
+        <rect x="22" y="266" width="62" height="7" rx="3.5" fill="#fff" opacity=".6"/>
+        <rect x="22" y="290" width="116" height="4" rx="2" fill="#fff" opacity=".3"/>
+        <rect x="22" y="290" width="70" height="4" rx="2" fill="#8cc8ff"/>
+        <g fill="#fff" opacity=".85"><circle cx="134" cy="200" r="7"/><circle cx="134" cy="224" r="7"/><circle cx="134" cy="248" r="7"/></g>
+      </g>
+    </svg>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>O que está incluso</h2>
+  <div class="inc">
+    <div><b>Roteiro</b><span>Ideias e roteiros de cada vídeo enviados antes da gravação, para sua aprovação.</span></div>
+    <div><b>Gravação</b><span>Captação na loja: produtos, novidades, bastidores e os eventos de sábado. A quantidade de deslocamentos varia conforme o pacote.</span></div>
+    <div><b>Edição</b><span>Cortes dinâmicos, legendas na tela e trilha no formato que o Reels entrega mais.</span></div>
+    <div><b>Copy e publicação</b><span>Legenda de cada vídeo escrita e publicada no perfil no dia combinado.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Escolha o pacote</h2>
+  <div class="pk">
+    <div class="plan"><small>1 vídeo por semana</small><h3>Essencial</h3><b>R$ 600<em>/mês</em></b><div class="pv">R$ 150 por vídeo</div>
+      <ul><li>4 vídeos no mês</li><li>Roteiros enviados previamente</li><li>Gravação, edição e legenda</li><li><b style="all:unset;color:inherit;font-weight:700">1 deslocamento no mês</b> para gravação</li><li>Publicação no perfil</li></ul></div>
+    <div class="plan main"><span class="rib">Recomendado</span><small>2 vídeos por semana</small><h3>Constância</h3><b>R$ 800<em>/mês</em></b><div class="pv">R$ 100 por vídeo</div>
+      <ul><li>8 vídeos no mês</li><li>Roteiros enviados previamente</li><li>Gravação, edição e legenda</li><li><b style="all:unset;color:inherit;font-weight:700">2 deslocamentos no mês</b> para gravação</li><li>Publicação no perfil</li></ul></div>
+    <div class="plan"><small>3 vídeos por semana</small><h3>Presença total</h3><b>R$ 1.200<em>/mês</em></b><div class="pv">R$ 100 por vídeo</div>
+      <ul><li>12 vídeos no mês</li><li>Roteiros enviados previamente</li><li>Gravação, edição e legenda</li><li><b style="all:unset;color:inherit;font-weight:700">2 deslocamentos no mês</b> para gravação</li><li>Publicação no perfil</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Como funciona</h2>
+  <ol class="steps">
+    <li><b>Aprovação</b><span>Escolha do pacote e pagamento inicial para início do serviço.</span></li>
+    <li><b>Roteiros</b><span>Pauta do mês e roteiros enviados para aprovação.</span></li>
+    <li><b>Gravação</b><span>Captação na loja nos dias combinados, 1 ou 2 vezes no mês conforme o pacote.</span></li>
+    <li><b>Publicação</b><span>Vídeos editados e publicados ao longo do mês.</span></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Condições</h2>
+  <div class="cond">
+    <div><span>Início do serviço</span><span>Mediante pagamento inicial</span></div>
+    <div><span>Pagamento</span><span>Mensal, via Pix ou transferência</span></div>
+    <div><span>Ajustes nos vídeos</span><span>2 rodadas por vídeo</span></div>
+    <div><span>Não incluso</span><span>Artes estáticas, stories e anúncios pagos</span></div>
+    <div><span>Validade da proposta</span><span>7 dias, até 04/01/2027</span></div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <div><h2>Vamos começar?</h2><p>É só me dizer qual pacote faz mais sentido que eu já monto a pauta de vídeos do primeiro mês.</p></div>
+  <div class="side"><a class="btn" href="https://wa.me/5581987449704?text=Ol%C3%A1%20Luan%2C%20quero%20aprovar%20a%20proposta%20de%20v%C3%ADdeos%20da%20QB%20Geek.">Aprovar pelo WhatsApp</a><small>(81) 98744-9704</small></div>
+</div></section>
+
+<footer><div class="wrap">Luan Silva · Estratégia, conteúdo e direção criativa</div></footer>
+</body>
+</html>
